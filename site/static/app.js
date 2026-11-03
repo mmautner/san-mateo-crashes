@@ -69,6 +69,21 @@ function setupSearch(data) {
       { enableHighAccuracy: false, timeout: 10000 });
     });
   }
+
+  // A maxmautner.com post's lookup box sends readers here as #q=<what they typed>. It's in the fragment, not a
+  // ?query, so it never reaches the server or GA's page URL. Show the matches, then clear it from the address bar.
+  const m = location.hash.match(/^#q=(.*)$/);
+  if (m) {
+    let q = "";
+    try { q = decodeURIComponent(m[1]).slice(0, 100); } catch (e) { /* malformed */ }
+    history.replaceState(null, "", location.pathname + location.search);
+    if (q.trim()) {
+      input.focus();
+      input.value = q;
+      input.dispatchEvent(new Event("input"));
+      track("post_search_arrived", { matches: items.length });
+    }
+  }
 }
 
 const POPUP_ROWS = new Set(["Type of crash", "Cause the officer recorded"]);

@@ -136,6 +136,22 @@ def small_print(issue_title=None, page_url=None):
 </div>"""
 
 
+# Essays on maxmautner.com that explain what these pages count. Every intersection page links the
+# default; an intersection with its own essay links that instead. Post URLs are the built paths on the blog.
+READ_DEFAULT = ('Why these numbers matter beyond one corner: '
+                '<a href="/2026/09/27/when-we-talk-about-traffic-violence.html" data-track="post_clicked" '
+                'data-track-post="when-we-talk-about-traffic-violence">When we talk about traffic violence</a>.')
+READ_FOR = {
+    "monte-diablo-ave-and-n-san-mateo-dr": (
+        'The city put an all-way stop here on September 11, 2026, after the crashes counted above. How that happened: '
+        '<a href="/2026/09/17/stop-sign.html" data-track="post_clicked" data-track-post="stop-sign">A stop sign for $1,000</a>.'),
+}
+
+
+def read_more(id_):
+    return f'<p class="cx-meta cx-read">{READ_FOR.get(id_, READ_DEFAULT)}</p>'
+
+
 def intersection_page(id_, p, meta):
     path = f"{BASE}{id_}/"
     title = f"Crashes near {p['label']}, San Mateo"
@@ -193,6 +209,8 @@ def intersection_page(id_, p, meta):
   <ul class="cx-list" id="cx-list"></ul>
   <button type="button" class="cx-btn cx-more" id="cx-more" data-track="show_all_clicked" hidden></button>
   <noscript><p class="cx-meta">Turn on JavaScript to see the map and the list of crashes.</p></noscript>
+
+  {read_more(id_)}
 
   {search_box("Look up another intersection")}
   {small_print(f"Possible error: {p['label']}", CFG['site_url'] + path)}
