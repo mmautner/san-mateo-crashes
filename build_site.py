@@ -46,6 +46,7 @@ HEADER = """<header role="banner">
   <a href="/" class="site-title">Max Mautner</a>
   <nav role="navigation"><ul>
     <li><a href="/writing/">Essays</a></li>
+    <li><a href="/tools/" class="active">Tools</a></li>
     <li><a href="/about/">About</a></li>
     <li><a href="/subscribe/" class="nav-button">Subscribe</a></li>
     <li><button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
@@ -133,6 +134,7 @@ def small_print(issue_title=None, page_url=None):
   <p>Data: California Highway Patrol, <a href="{CFG['ccrs_url']}">California Crash Reporting System</a>. Crashes on US-101, SR-92 and I-280 and their ramps are not counted. <a href="{BASE}methodology/">How this was counted</a>.</p>
   <p>Made by <a href="/about/">Max Mautner</a> from public police data. <a href="{CFG['repo_url']}">The code is public</a>, so anyone can check how the numbers are counted.</p>
   <p><a href="{e(issue)}" data-track="error_report_clicked">Report an error</a>. {contact_line}</p>
+  <p><a href="/tools/">More tools for San Mateo's streets</a></p>
 </div>"""
 
 
