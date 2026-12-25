@@ -1,11 +1,11 @@
 {
-  "_readme": "One entry per San Mateo City Council district. Edit names, titles and emails here; the page reads this file directly. Districts 1, 3 and 5 are on the November 2026 ballot: update them when the new council is seated in December 2026. Source: cityofsanmateo.org staff directory (checked 2026-10-15) and San Mateo County LAFCO city profile.",
-  "checked": "2026-10-15",
+  "_readme": "One entry per San Mateo City Council district. Edit names, titles and emails here; the page reads this file directly. The mayor and deputy mayor rotate every December: update titles then. Districts 2 and 4 are next on the ballot in November 2028; 1, 3 and 5 in November 2030. Source: cityofsanmateo.org/166/Meet-Your-Council and each member's page (checked 2026-12-25).",
+  "checked": "2026-12-25",
   "members": {
-    "1": { "name": "Lisa Diaz Nash", "title": "Council Member", "salutation": "Council Member Diaz Nash", "email": "ldiaznash@cityofsanmateo.org", "term_ends": "2026-12" },
-    "2": { "name": "Nicole Fernandez", "title": "Deputy Mayor", "salutation": "Deputy Mayor Fernandez", "email": "nfernandez@cityofsanmateo.org", "term_ends": "2028-12" },
-    "3": { "name": "Rob Newsom", "title": "Council Member", "salutation": "Council Member Newsom", "email": "rnewsom@cityofsanmateo.org", "term_ends": "2026-12" },
-    "4": { "name": "Danielle Cwirko-Godycki", "title": "Council Member", "salutation": "Council Member Cwirko-Godycki", "email": "dcwirkogodycki@cityofsanmateo.org", "term_ends": "2028-12" },
-    "5": { "name": "Adam Loraine", "title": "Mayor", "salutation": "Mayor Loraine", "email": "aloraine@cityofsanmateo.org", "term_ends": "2026-12" }
+    "1": { "name": "Lisa Diaz Nash", "title": "Council Member", "salutation": "Council Member Diaz Nash", "email": "ldiaznash@cityofsanmateo.org", "term_ends": "2030-12" },
+    "2": { "name": "Nicole Fernandez", "title": "Mayor", "salutation": "Mayor Fernandez", "email": "nfernandez@cityofsanmateo.org", "term_ends": "2028-12" },
+    "3": { "name": "Seema Patel", "title": "Council Member", "salutation": "Council Member Patel", "email": "spatel@cityofsanmateo.org", "term_ends": "2030-12" },
+    "4": { "name": "Danielle Cwirko-Godycki", "title": "Deputy Mayor", "salutation": "Deputy Mayor Cwirko-Godycki", "email": "dcwirkogodycki@cityofsanmateo.org", "term_ends": "2028-12" },
+    "5": { "name": "Adam Loraine", "title": "Council Member", "salutation": "Council Member Loraine", "email": "aloraine@cityofsanmateo.org", "term_ends": "2030-12" }
   }
 }

@@ -36,7 +36,7 @@ pipeline/.venv/bin/python pipeline/report.py > pipeline/REPORT.md
 Read `REPORT.md` before deploying. Check:
 - **Reporting gaps**: the agency table. If a police department has months with almost no reports, add them to `GAPS` in `pipeline/export.py`, and move `DEFAULT_FIRST_YEAR` if the gap falls in the default range.
 - **Newest year**: compare it with the two before it. Reports keep arriving for months; a low newest year may still be filling in.
-- **Council**: `site/council.json` (districts 1, 3 and 5 change after the November 2026 election).
+- **Council**: `site/council.json` (the mayor and deputy mayor rotate every December; districts 2 and 4 are next elected in November 2028, and 1, 3 and 5 in November 2030).
 - **City plans**: `lrsp.json` and `ped.json` are entered by hand; `tod.json` and `bmp.json` are generated from the city's PDFs. When the city updates a plan or completes a project, edit the hand-entered file (or the extractor's alias tables) and rerun `pipeline/plans.py`. A new recommendation must be added to `site/plans/kinds.json` (what it takes: signal timing/signs/paint, construction, or studies/enforcement), or `plans.py` stops.
 
 The newest full year is picked up automatically (the current partial year is always left out).
