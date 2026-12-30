@@ -576,7 +576,8 @@ function createMap(int, el) {
         m.on("mouseleave", layer, () => { m.getCanvas().style.cursor = ""; });
       }
       // follow the site's light/dark toggle
-      new MutationObserver(() => { ready = false; m.setStyle(styleUrl()); })
+      // diff: false, or MapLibre patches the old style in place, drops our layers and never fires style.load.
+      new MutationObserver(() => { ready = false; m.setStyle(styleUrl(), { diff: false }); })
         .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     };
     document.head.append(js);
