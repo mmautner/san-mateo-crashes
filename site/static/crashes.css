@@ -41,6 +41,15 @@ header nav a { font-size: 16px; color: var(--text-2); text-decoration: none; }
 [data-theme="dark"] .dark-mode-toggle .icon-sun { display: none; }
 @media (max-width: 45rem) { header { padding: 12px 14px; } header nav ul { gap: .75rem; } }
 
+/* From 385 to about 405px wide (most recent iPhones) the header is too wide for 1 line and cut off the dark-mode button.
+   Use the site stylesheet's own small-phone sizes a little sooner. "html" makes these win over that stylesheet, which loads later. */
+@media (max-width: 26rem) {
+  html header { padding: 12px; }
+  html .site-title { font-size: 13px; letter-spacing: .08em; }
+  html header nav a { font-size: 14px; }
+  html header nav ul { gap: .6rem; }
+}
+
 .cx [hidden] { display: none !important; }
 .cx { max-width: 44rem; margin: 0 auto; padding: 20px 16px 48px; color: var(--text-2); }
 .cx a { color: var(--accent); }
