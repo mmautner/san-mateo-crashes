@@ -9,7 +9,7 @@ crashes.json
     date    "YYYY-MM-DD"; "YYYY-MM" when someone was killed (no day is published)
     place   index into `places` (nearest intersection label), or -1
     how     0 = report's coordinates, 1 = placed from the street description
-            (no coordinates, or coordinates > 200 m from the description)
+            (no coordinates, or coordinates > 200 m from the description, or corrected by hand)
     people  string of 2-letter codes, one per person hurt:
             mode (w walking, b biking, s scooter, v in a vehicle) +
             severity (k killed, s seriously injured, o other injury)

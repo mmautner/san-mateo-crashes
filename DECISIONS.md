@@ -35,7 +35,9 @@ stops opening. It doesn't rebuild the site, because each of those needs a person
   since the officer's crash totals include them. Stand-up scooters are their own group; mopeds stay
   "in a vehicle." Freeway crashes are left out.
 - **Locations:** a crash whose coordinates are more than 200 m from the streets named in its
-  report is placed from the street description instead.
+  report is placed from the street description instead. Closer mismatches found by hand are listed in
+  `USE_STREET_NAMES` in `pipeline/build.py`. The first is the December 9, 2024 crash at E Poplar Ave and
+  N San Mateo Dr, which the coordinates put one block east at Ellsworth Ave.
 - **Deaths:** only month, year and how the person was traveling are shown; no age or sex.
 - **URL:** the site lives at `/san-mateo-crashes/` because `/crashes/` on maxmautner.com is a
   permanent redirect to a blog post and must keep working.

@@ -89,7 +89,7 @@ Mode (`InjuredPersonType`, then the person's party `PartyType` / `Vehicle1TypeDe
 | 2021 | 361 | 200 | 18 | 20 | 161 | 1 | 14 | 611 | 66 | 36 | 7 | 2026-10-15 |
 | 2022 | 317 | 184 | 19 | 21 | 144 | 2 | 7 | 601 | 50 | 34 | 2 | 2026-10-15 |
 | 2023 | 610 | 381 | 50 | 28 | 299 | 0 | 20 | 619 | 36 | 38 | 3 | 2026-10-15 |
-| 2024 | 649 | 411 | 49 | 51 | 309 | 2 | 16 | 628 | 37 | 36 | 2 | 2026-10-15 |
+| 2024 | 649 | 411 | 49 | 51 | 309 | 2 | 16 | 628 | 37 | 37 | 2 | 2026-10-15 |
 | 2025 | 502 | 362 | 50 | 35 | 274 | 3 | 21 | 580 | 41 | 24 | 1 | 2026-10-15 |
 
 2025 people hurt = 362 vs 2023–2024 average 396 (-9%).
@@ -119,7 +119,7 @@ Mode (`InjuredPersonType`, then the person's party `PartyType` / `Vehicle1TypeDe
 - 2021: City Name = San Mateo missing coordinates: 10 of 767 (1.3%); all nearby-city reports missing coordinates: 66, placed from street names and inside study area: 36
 - 2022: City Name = San Mateo missing coordinates: 3 of 653 (0.5%); all nearby-city reports missing coordinates: 50, placed from street names and inside study area: 34
 - 2023: City Name = San Mateo missing coordinates: 4 of 968 (0.4%); all nearby-city reports missing coordinates: 36, placed from street names and inside study area: 38
-- 2024: City Name = San Mateo missing coordinates: 3 of 983 (0.3%); all nearby-city reports missing coordinates: 37, placed from street names and inside study area: 36
+- 2024: City Name = San Mateo missing coordinates: 3 of 983 (0.3%); all nearby-city reports missing coordinates: 37, placed from street names and inside study area: 37
 - 2025: City Name = San Mateo missing coordinates: 1 of 843 (0.1%); all nearby-city reports missing coordinates: 41, placed from street names and inside study area: 24
 
 Unplaced San Mateo reports (2021–2025) with anyone hurt:
@@ -166,21 +166,21 @@ Test intersection North San Mateo Drive & Monte Diablo Avenue: 66 people (walkin
 
 ## 4. Coordinates vs. street descriptions
 
-Of 1761 located crashes 2023–2025, 1005 have street names that match an OSM intersection. Distance from the reported coordinates to that intersection, minus the stated offset:
+Of 1761 located crashes 2023–2025, 1004 have street names that match an OSM intersection. Distance from the reported coordinates to that intersection, minus the stated offset:
 
-- within 25 m: 70.0%
-- within 50 m: 82.4%
-- within 100 m: 92.0%
+- within 25 m: 70.1%
+- within 50 m: 82.5%
+- within 100 m: 92.1%
 - within 200 m: 99.9%
 - within 400 m: 99.9%
 
 Five randomly chosen crashes (seed 2023):
 
 - **2/29/2024 **, report says *CALIFORNIA DR* & *NORTH LN*, at the intersection. Coordinates 37.57997, -122.34585 are 8 m from OSM California Drive & North Lane.
-- **1/16/2025 **, report says *PARK RD* & *HOWARD AV*, 208 F S. Coordinates 37.57724, -122.34568 are 2 m from OSM Howard Avenue & Park Road.
-- **12/18/2025**, report says *S EL CAMINO REAL* & *23RD AVE*, at the intersection. Coordinates 37.54568, -122.30744 are 41 m from OSM South El Camino Real & 23rd Avenue.
+- **2/8/2025 5**, report says *SHOREVIEW AVENUE* & *OCEAN VIEW AVENUE*, 270 F E. Coordinates 37.57312, -122.30577 are 82 m from OSM Shoreview Avenue & Ocean View Avenue.
+- **12/12/2025**, report says *SOUTH FREMONT STREET* & *CYPRESS AVENUE*, 20 F N. Coordinates 37.57106, -122.32126 are 1 m from OSM Cypress Avenue & North Fremont Street.
 - **5/22/2024 **, report says *S NORFOLK ST* & *E HILLSDALE BLVD*, 41 F S. Coordinates 37.54623, -122.28516 are 14 m from OSM East Hillsdale Boulevard & South Norfolk Street.
-- **8/28/2025 **, report says *TILTON AV* & *N DELAWARE ST*, 5 F N. Coordinates 37.57097, -122.32426 are 2 m from OSM North Delaware Street & Tilton Avenue.
+- **8/28/2025 **, report says *36TH AV* & *EDISON ST*, 253 F W. Coordinates 37.53310, -122.30004 are 71 m from OSM 36th Avenue & Edison Street.
 
 Largest mismatches (1 over 200 m):
 

@@ -275,6 +275,10 @@ def intersection_index(ints):
 # ---------------------------------------------------------------- locating crashes
 
 MOVE_IF_OFF_M = 200    # coordinates this far from the described spot are replaced
+# Reports checked by hand: the coordinates are wrong by less than MOVE_IF_OFF_M, so use the street description.
+USE_STREET_NAMES = {
+    "4499134",  # Dec 9, 2024: officer named N San Mateo Dr & E Poplar Ave, in the crosswalk; coordinates are at Ellsworth Ave
+}
 AMBIGUOUS_M = 300      # same two street names meeting this far apart: don't guess
 
 
@@ -304,13 +308,13 @@ def described_location(r, idx):
 def locate(r, idx):
     """(x, y, how). how is 'reported' (report's coordinates), 'street_names'
     (no coordinates; placed from the street description) or 'moved'
-    (coordinates more than MOVE_IF_OFF_M from the street description; the
-    description wins). (None, None, 'unplaced') if neither is usable."""
+    (coordinates more than MOVE_IF_OFF_M from the street description, or listed
+    in USE_STREET_NAMES; the description wins). (None, None, 'unplaced') if neither is usable."""
     xy = crash_xy(r)
     desc = described_location(r, idx) if r["SecondaryRoad"] else None
     if xy is None:
         return (*desc, "street_names") if desc else (None, None, "unplaced")
-    if desc and math.dist(xy, desc) > MOVE_IF_OFF_M:
+    if desc and (r["Collision Id"] in USE_STREET_NAMES or math.dist(xy, desc) > MOVE_IF_OFF_M):
         return (*desc, "moved")
     return (*xy, "reported")
 
